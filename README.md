@@ -6,7 +6,7 @@
 
 <p><em>Ongole, Andhra Pradesh, India 📍</em></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsha-vardhan-reddy-katari/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katari-harsha-vardhan-reddy/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshaweb09)
 [![Discord](https://img.shields.io/badge/Discord-harshaweb09-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/harshaweb09)
 [![Email](https://img.shields.io/badge/Gmail-harsha.web09@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harsha.web09@gmail.com)
