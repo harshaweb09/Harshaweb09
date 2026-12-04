@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Katari Harsha Vardhan Reddy 👋</h1>
 
-<p><strong>BCA Student · Frontend Developer · Open Source Enthusiast</strong></p>
+<p><strong>BCA Student . Learning Frontend Development·</strong></p>
 
 <p><em>Ongole, Andhra Pradesh, India 📍</em></p>
 
